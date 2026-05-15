@@ -16,7 +16,7 @@
   decisions/      — 架构决策 (ADR)，含 rejected alternatives
   business/       — 业务知识、流程、历史教训
   product/        — 产品意图、UX 哲学
-  discussions/    — 讨论记录，含 tradeoff 和被否决方案
+  dev-log/    — 讨论记录，含 tradeoff 和被否决方案
   current-state/  — 系统现状快照
 ```
 
@@ -27,7 +27,7 @@
 当对话中出现以下情况时，**主动**写入 vault，不需要用户提醒：
 
 1. **做了架构决策** — 选择了 A 而不是 B → `decisions/`
-2. **否决了某个方案** — 讨论后明确排除了某选项 → `discussions/{domain}/` 的 Rejected Alternatives
+2. **否决了某个方案** — 讨论后明确排除了某选项 → `dev-log/{domain}/` 的 Rejected Alternatives
 3. **发现了业务规则** — "这个不能这样做，因为..." → `business/`
 4. **确立了产品原则** — "用户体验应该是..." → `product/`
 5. **产生了硬约束** — "绝对不允许..." → `rules/`

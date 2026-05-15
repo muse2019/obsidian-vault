@@ -38,4 +38,4 @@ AI 容易犯的过度设计：
 
 ## 相关讨论
 
-- [[discussions/xxx]]
+- [[dev-log/xxx]]

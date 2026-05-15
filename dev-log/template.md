@@ -1,18 +1,18 @@
 ---
-type: discussion
+type: dev-log
 domain: {domain}
 date: {{date}}
 participants: [参与者]
 outcome: decided | deferred | ongoing
 ---
 
-# {Topic} 讨论记录
+# {Topic} 开发日志
 
 ## 问题
 
-讨论了什么问题。
+遇到了什么问题。
 
-## 讨论内容
+## 分析
 
 关键观点和论据。
 
@@ -38,7 +38,7 @@ outcome: decided | deferred | ongoing
 
 ## Future Triggers
 
-什么情况下需要重新讨论。
+什么情况下需要重新评估。
 
 ## 相关决策
 

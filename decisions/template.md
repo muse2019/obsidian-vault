@@ -43,7 +43,7 @@ deciders: [参与者]
 
 ## 相关讨论
 
-- [[discussions/{domain}/{topic}]]
+- [[dev-log/{domain}/{topic}]]
 
 ## 未来触发条件
 

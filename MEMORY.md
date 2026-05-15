@@ -31,12 +31,12 @@ ADR 格式记录的架构决策。
 - [[product/ai-memory-philosophy]] — AI 项目记忆哲学
 - [[product/template]] — 产品意图模板
 
-## Discussions (讨论记忆)
+## Dev Log (开发日志)
 
-按领域分类的讨论记录，包含 tradeoff 和 rejected alternatives。
+按领域分类的开发记录，包含 tradeoff 和 rejected alternatives。
 
-- [[discussions/memory/2026-05-15-ai-project-memory-system]] — AI 项目记忆系统设计
-- [[discussions/template]] — 讨论模板
+- [[dev-log/memory/2026-05-15-ai-project-memory-system]] — AI 项目记忆系统设计
+- [[dev-log/template]] — 日志模板
 
 ## Current State (系统现状)
 
@@ -53,7 +53,7 @@ ADR 格式记录的架构决策。
 2. 根据当前任务，检索相关领域的记忆
 3. 不要一次性加载所有记忆
 
-### 讨论结束时
+### 开发结束时
 1. 总结结论、why、constraints、rejected ideas
 2. 写入对应目录
 3. 更新此索引
@@ -63,4 +63,4 @@ ADR 格式记录的架构决策。
 - 决策：`{date}-{topic}.md` 或 `{topic}.md`
 - 业务：`{domain}.md`
 - 产品：`{aspect}.md`
-- 讨论：`{domain}/{date}-{topic}.md`
+- 日志：`{domain}/{date}-{topic}.md`

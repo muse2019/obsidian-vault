@@ -48,4 +48,4 @@ Claude Code 的 hook 系统只能看到工具调用的输入输出，无法分�
 
 ## 相关讨论
 
-- [[discussions/memory/2026-05-15-ai-project-memory-system]]
+- [[dev-log/memory/2026-05-15-ai-project-memory-system]]

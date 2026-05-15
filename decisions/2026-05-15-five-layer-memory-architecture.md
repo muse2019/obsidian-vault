@@ -53,7 +53,7 @@ Obsidian 天然匹配 AI memory 需求：markdown-first、本地存储、双向�
 
 ## 相关讨论
 
-- [[discussions/memory/2026-05-15-ai-project-memory-system]]
+- [[dev-log/memory/2026-05-15-ai-project-memory-system]]
 
 ## 未来触发条件
 

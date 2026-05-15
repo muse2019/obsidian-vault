@@ -48,4 +48,4 @@ AI 项目记忆 ≠ 日志。日志记录事件，记忆记录知识。
 
 ## 相关讨论
 
-- [[discussions/memory/2026-05-15-ai-project-memory-system]]
+- [[dev-log/memory/2026-05-15-ai-project-memory-system]]

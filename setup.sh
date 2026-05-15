@@ -33,7 +33,7 @@ metadata:
 - `decisions/` — 架构决策记录 (ADR)
 - `business/` — 业务知识、流程、历史教训
 - `product/` — 产品意图、UX 哲学
-- `discussions/` — 讨论记录（含 rejected alternatives）
+- `dev-log/` — 讨论记录（含 rejected alternatives）
 - `current-state/` — 系统现状快照
 
 ## 使用方式

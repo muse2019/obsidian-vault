@@ -7,14 +7,14 @@
    - 业务知识（流程、规则、历史教训）
    - 产品意图（UX 原则、设计哲学）
    - 硬约束（不允许做的事）
-   - 讨论结论（tradeoff、rejected alternatives）
+   - 开发记录（tradeoff、rejected alternatives）
 
 2. 对每条记忆，写入对应目录：
    - `~/obsidian-vault/rules/{domain}.md`
    - `~/obsidian-vault/decisions/{date}-{topic}.md`
    - `~/obsidian-vault/business/{domain}.md`
    - `~/obsidian-vault/product/{aspect}.md`
-   - `~/obsidian-vault/discussions/{domain}/{date}-{topic}.md`
+   - `~/obsidian-vault/dev-log/{domain}/{date}-{topic}.md`
 
 3. 每个文件必须包含：
    - frontmatter（type, date, domain）
