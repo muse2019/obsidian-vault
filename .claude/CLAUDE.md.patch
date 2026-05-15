@@ -1,0 +1,51 @@
+# Project Semantic Memory (项目语义记忆)
+
+长期项目知识存储在 `~/obsidian-vault/`。这是 AI 的"项目大脑"。
+
+## 启动时
+
+1. 读取 `~/obsidian-vault/MEMORY.md` 获取索引
+2. 根据当前任务，按需读取相关领域的记忆
+3. 不要一次性加载所有记忆
+
+## 目录结构
+
+```
+~/obsidian-vault/
+  rules/          — 硬约束，不允许违反
+  decisions/      — 架构决策 (ADR)，含 rejected alternatives
+  business/       — 业务知识、流程、历史教训
+  product/        — 产品意图、UX 哲学
+  discussions/    — 讨论记录，含 tradeoff 和被否决方案
+  current-state/  — 系统现状快照
+```
+
+## 记忆记录规则
+
+### 何时记录（自动判断）
+
+当对话中出现以下情况时，**主动**写入 vault，不需要用户提醒：
+
+1. **做了架构决策** — 选择了 A 而不是 B → `decisions/`
+2. **否决了某个方案** — 讨论后明确排除了某选项 → `discussions/{domain}/` 的 Rejected Alternatives
+3. **发现了业务规则** — "这个不能这样做，因为..." → `business/`
+4. **确立了产品原则** — "用户体验应该是..." → `product/`
+5. **产生了硬约束** — "绝对不允许..." → `rules/`
+6. **踩了坑** — "之前这样试过，失败了" → `business/` 的历史教训
+
+### 记录格式
+
+用 Write 工具直接写入 `~/obsidian-vault/` 对应目录。文件必须包含：
+- frontmatter（type, date, domain）
+- 结论
+- **Why**（最重要的部分）
+- **Rejected Alternatives**（被否决的方案）
+- 相关链接（双向链接）
+
+### 记录后
+
+写入后告知用户：「已记录到 vault: {path}」，不需要长篇解释。
+
+### 用户说"记录"时
+
+如果用户说"记录"、"remember"、"保存这次讨论"，立即提取当前对话的所有重要内容写入 vault。
