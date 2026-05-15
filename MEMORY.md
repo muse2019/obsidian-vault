@@ -14,6 +14,8 @@ AI 不允许违反的规则。
 
 ADR 格式记录的架构决策。
 
+- [[decisions/2026-05-15-five-layer-memory-architecture]] — 五层项目语义记忆架构
+- [[decisions/2026-05-15-claude-memory-recording-mechanism]] — Claude 记忆记录机制
 - [[decisions/template]] — 决策模板
 
 ## Business (业务知识)
@@ -26,12 +28,14 @@ ADR 格式记录的架构决策。
 
 产品哲学、用户体验原则。
 
+- [[product/ai-memory-philosophy]] — AI 项目记忆哲学
 - [[product/template]] — 产品意图模板
 
 ## Discussions (讨论记忆)
 
 按领域分类的讨论记录，包含 tradeoff 和 rejected alternatives。
 
+- [[discussions/memory/2026-05-15-ai-project-memory-system]] — AI 项目记忆系统设计
 - [[discussions/template]] — 讨论模板
 
 ## Current State (系统现状)
